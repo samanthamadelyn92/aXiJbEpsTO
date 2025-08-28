@@ -1,0 +1,30 @@
+```python
+import random
+
+class Animal:
+    def __init__(self, name, species):
+        self.name = name
+        self.species = species
+
+    def make_sound(self):
+        pass
+
+class Dog(Animal):
+    def __init__(self, name):
+        super().__init__(name, "Dog")
+
+    def make_sound(self):
+        return "Woof!"
+
+class Cat(Animal):
+    def __init__(self, name):
+        super().__init__(name, "Cat")
+
+    def make_sound(self):
+        return "Meow!"
+
+animals = [Dog("Buddy"), Cat("Whiskers")]
+
+for animal in animals:
+    print(f"{animal.name} the {animal.species} says {animal.make_sound()}")
+```
